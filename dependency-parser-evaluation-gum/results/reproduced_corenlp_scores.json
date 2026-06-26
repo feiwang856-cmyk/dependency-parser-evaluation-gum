@@ -1,0 +1,12 @@
+{
+  "parser": "CoreNLP",
+  "tokens_evaluated": 19937,
+  "correct_heads": 13811,
+  "correct_head_and_label": 12158,
+  "uas": 0.6927321061343231,
+  "las": 0.6098209359482369,
+  "skipped_source_rows": 36,
+  "token_mismatches": 46,
+  "label_matching": "case-sensitive exact match",
+  "las_definition": "head and dependency label must both match"
+}

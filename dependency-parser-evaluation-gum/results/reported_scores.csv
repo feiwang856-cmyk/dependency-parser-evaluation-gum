@@ -1,0 +1,3 @@
+parser,uas,las,status
+CoreNLP,0.69,0.61,reproduced from retained evaluation files
+UUParser,0.86,0.83,reported in final project report; prediction file not retained

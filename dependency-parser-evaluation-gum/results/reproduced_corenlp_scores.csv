@@ -1,0 +1,2 @@
+parser,tokens_evaluated,correct_heads,correct_head_and_label,uas,las
+CoreNLP,19937,13811,12158,0.692732,0.609821

@@ -1,0 +1,3 @@
+parser,head_classification,subject_verb,object_verb,modifier,status
+CoreNLP,6126,212,106,314,reported in final report; head count independently reproduced
+UUParser,2619,124,106,323,reported in final report; prediction file not retained
